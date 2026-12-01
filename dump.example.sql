@@ -317,7 +317,7 @@ INSERT INTO `users` (`id`, `name`, `email`, `password`, `user_type_id`, `group_i
 (22, 'Дубровин Николай Иванович', 'user22@elerance.com', '$2y$10$cYiNBNNYQfBN/Cd4Tkir7OM7fBxyanzebm3hJ55BDAzi.kuKSCFCy', 2, NULL, NULL, NULL, NULL, NULL),
 (23, 'Макаров Руслан Ильич', 'user23@elerance.com', '$2y$10$cYiNBNNYQfBN/Cd4Tkir7OM7fBxyanzebm3hJ55BDAzi.kuKSCFCy', 2, NULL, NULL, NULL, NULL, NULL),
 (24, 'Дмитриев Михаил Александрович', 'user24@elerance.com', '$2y$10$cYiNBNNYQfBN/Cd4Tkir7OM7fBxyanzebm3hJ55BDAzi.kuKSCFCy', 3, NULL, NULL, NULL, NULL, NULL),
-(25, 'Расписание', 'raspisaniye@elerance.com', 'raspisaniye', 4, NULL, 'NBIpgO0ZZROwriCoLg2bZ4qmWEkMiXxopZOZ2perUNbvNWOmVQJqVtje8QCI', NULL, NULL, NULL);
+(25, 'Расписание', 'raspisaniye@elerance.com', 'raspisaniye', 4, NULL, NULL, NULL, NULL, NULL);
 
 -- --------------------------------------------------------
 
